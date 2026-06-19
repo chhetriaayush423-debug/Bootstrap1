@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">BootstrapSite</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1 class="display-3 fw-bold">Build Responsive Websites</h1>
+
+        <p class="lead my-4">
+            A modern website created mainly using Bootstrap 5 components and utilities.
+        </p>
+
+        <a href="#services" class="btn btn-primary btn-lg px-4">
+            Explore Services
+        </a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+                <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                class="img-fluid rounded shadow"
+                alt="About">
+            </div>
+
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-3">About Us</h2>
+
+                <p class="text-muted">
+                    This website demonstrates how Bootstrap can be used as the primary
+                    framework for creating responsive and professional web interfaces.
+                </p>
+
+                <div class="row text-center mt-4">
+
+                    <div class="col-4">
+                        <h3 class="text-primary">50+</h3>
+                        <p>Projects</p>
+                    </div>
+
+                    <div class="col-4">
+                        <h3 class="text-primary">30+</h3>
+                        <p>Clients</p>
+                    </div>
+
+                    <div class="col-4">
+                        <h3 class="text-primary">5+</h3>
+                        <p>Years</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Our Services
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 service-card">
+                    <div class="card-body text-center p-4">
+                        <h4 class="mb-3">Web Design</h4>
+                        <p>
+                            Modern and attractive website designs using Bootstrap.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 service-card">
+                    <div class="card-body text-center p-4">
+                        <h4 class="mb-3">Development</h4>
+                        <p>
+                            Responsive websites optimized for all devices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 service-card">
+                    <div class="card-body text-center p-4">
+                        <h4 class="mb-3">SEO</h4>
+                        <p>
+                            Improve your online presence and search visibility.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Portfolio
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?1"
+                     class="img-fluid rounded shadow">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?2"
+                     class="img-fluid rounded shadow">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?3"
+                     class="img-fluid rounded shadow">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Contact Us
+        </h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="card shadow border-0">
+                    <div class="card-body p-4">
+
+                        <form>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <input type="text"
+                                    class="form-control"
+                                    placeholder="Full Name">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <input type="email"
+                                    class="form-control"
+                                    placeholder="Email Address">
+                                </div>
+
+                                <div class="col-12">
+                                    <textarea rows="5"
+                                    class="form-control"
+                                    placeholder="Message"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <button class="btn btn-primary">
+                                        Send Message
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+        <p class="mb-0">
+            © 2026 BootstrapSite. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
